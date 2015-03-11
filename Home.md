@@ -82,7 +82,3 @@ function start() {
 	</body>
 </html>
 `
-
-## Any question ?
-
-Do not hesitate to use that wiki or fill an issue.
