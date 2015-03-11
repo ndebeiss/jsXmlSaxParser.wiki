@@ -1,7 +1,4 @@
-#  Javascript SAX 2 Parser 
-
 A light weight JavaScript SAX 2 parser which reads an XML text and triggers standardized SAX 2 events.
-
 
 ## Introduction
 
