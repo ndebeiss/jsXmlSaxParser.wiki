@@ -7,17 +7,17 @@ A light weight JavaScript SAX 2 parser which reads an XML text and triggers stan
 
 That parser is able to read XML and its associated DTD. It will throw the events of :
 
-* [http://www.saxproject.org/apidoc/org/xml/sax/ContentHandler.html contentHandler]
+* [ContentHandler](http://www.saxproject.org/apidoc/org/xml/sax/ContentHandler.html)
 
-* [http://www.saxproject.org/apidoc/org/xml/sax/ErrorHandler.html errorHandler]
+* [ErrorHandler](http://www.saxproject.org/apidoc/org/xml/sax/ErrorHandler.html)
 
-* [http://www.saxproject.org/apidoc/org/xml/sax/DTDHandler.html dtdHandler]
+* [DTDHandler](http://www.saxproject.org/apidoc/org/xml/sax/DTDHandler.html)
 
-* [http://www.saxproject.org/apidoc/org/xml/sax/EntityResolver.html entityResolver]
+* [EntityResolver](http://www.saxproject.org/apidoc/org/xml/sax/EntityResolver.html)
 
-* [http://www.saxproject.org/apidoc/org/xml/sax/ext/DeclHandler.html declarationHandler]
+* [DeclHandler](http://www.saxproject.org/apidoc/org/xml/sax/ext/DeclHandler.html)
 
-* [http://www.saxproject.org/apidoc/org/xml/sax/ext/LexicalHandler.html lexicalHandler]
+* [LexicalHandler](http://www.saxproject.org/apidoc/org/xml/sax/ext/LexicalHandler.html)
 
 
 conforming to specification at http://www.saxproject.org/ .
