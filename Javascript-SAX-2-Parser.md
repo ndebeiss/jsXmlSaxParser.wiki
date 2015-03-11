@@ -1,6 +1,6 @@
 A light weight JavaScript SAX 2 parser which reads an XML text and triggers standardized SAX 2 events.
 
-## Introduction
+# Introduction
 
 That parser is able to read XML and its associated DTD. It will throw the events of :
 
@@ -18,14 +18,14 @@ That parser is able to read XML and its associated DTD. It will throw the events
 
 conforming to specification at http://www.saxproject.org/ .
 
-## How to use it
+# How to use it
 
-### Import library
+## Import library
 
     <script type="text/javascript" src="../jssaxparser/sax.js"></script>
     <script type="text/javascript" src="../jssaxparser/DefaultHandlers.js"></script>
 
-### Use it
+## Use it
 
 A simple example is :
 
@@ -36,7 +36,7 @@ A simple example is :
 
 Here, contentHandler is an instance of DefaultHandler2, receiving all events as defined at http://www.saxproject.org/apidoc/org/xml/sax/ext/DefaultHandler2.html
 
-### Do something
+## Do something
 
 Now you might want to do something with that XML, then you have to implement the methods of contentHandler :
 
@@ -44,7 +44,7 @@ Now you might want to do something with that XML, then you have to implement the
         document.getElementById("result").innerHTML += "<br/>startElement : [" + namespaceURI + "], [" + localName + "], [" + qName + "]";
     };
 
-### The whole page
+## The whole page
 
 Is commited under jssaxparser/examples/simple.html :
 
